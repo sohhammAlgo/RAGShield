@@ -1,0 +1,10 @@
+[project]
+name = "ragshield-backend"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["integration: needs a running Ollama and downloaded models (not run by default)"]
+addopts = "-m 'not integration'"

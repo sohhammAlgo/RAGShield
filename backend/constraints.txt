@@ -1,0 +1,10 @@
+# Versions the test suite ran against (Python 3.12). Used by the Docker build; remove -c in the Dockerfile to resolve freely.
+chromadb==1.5.9
+fastapi==0.162.2
+httpx==0.28.1
+pydantic-settings==2.16.2
+pydantic==2.14.3
+pypdf==5.9.0
+python-multipart==0.0.33
+starlette==1.10.0
+uvicorn==0.54.0
