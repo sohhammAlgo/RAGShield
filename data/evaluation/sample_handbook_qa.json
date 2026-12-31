@@ -1,0 +1,12 @@
+{
+  "description": "SAMPLE dataset for sample_corpus.md (synthetic; for trying the workflow, not a benchmark).",
+  "sample": true,
+  "cases": [
+    {"id": "leave-days", "question": "How many days of paid annual leave do full-time employees get?"},
+    {"id": "carry-over", "question": "How many unused leave days can be carried over to next year?"},
+    {"id": "remote-days", "question": "How many days per week can employees work remotely?"},
+    {"id": "meal-limit", "question": "What is the daily meal reimbursement limit?"},
+    {"id": "expense-deadline", "question": "How long do I have to submit an expense report?"},
+    {"id": "out-of-scope", "question": "What is the company's policy on stock options?"}
+  ]
+}
